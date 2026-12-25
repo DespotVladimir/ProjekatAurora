@@ -1,0 +1,8 @@
+Naslov: Mjesečni statusni izvještaj – mart 2026
+Tip: Mjesečni izvještaj
+Autor: Marko Petrović
+Datum: 2026-03-31
+
+Nakon usvajanja Aneksa 1, Projekat Aurora raspolaže budžetom od 150000 EUR, a rok završetka je 2026-07-31.
+Tehnička infrastruktura za Projekat Aurora ostaje na cloud provajderu AWS.
+Status bezbjednosne revizije za Projekat Aurora je i dalje: Na čekanju, jer čekamo završni pregled sigurnosnog tima.

@@ -1,0 +1,8 @@
+Naslov: Zapisnik sa sastanka o upravljanju rizicima
+Tip: Zapisnik sa sastanka
+Autor: Milica Stojanović
+Datum: 2026-03-12
+
+Sastanku je predsjedavao voditelj Projekta Aurora, Marko Petrović.
+Zbog nedostatka dokumentacije o kontroli pristupa, status bezbjednosne revizije za Projekat Aurora ocijenjen je kao: Blokirano.
+Tim mora hitno dostaviti tražene sigurnosne mjere kako bi se izbjeglo dalje odlaganje.

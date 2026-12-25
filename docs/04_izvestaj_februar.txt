@@ -1,0 +1,9 @@
+Naslov: Mjesečni statusni izvještaj – februar 2026
+Tip: Mjesečni izvještaj
+Autor: Marko Petrović
+Datum: 2026-02-28
+
+Projekat Aurora napreduje prema početnom planu za februar 2026. godine.
+Potvrđeni budžet za Projekat Aurora i dalje iznosi 120000 EUR, a planirani rok završetka je 2026-06-30.
+Infrastruktura za Projekat Aurora priprema se na platformi AWS.
+Status bezbjednosne revizije za Projekat Aurora je trenutno: Na čekanju.

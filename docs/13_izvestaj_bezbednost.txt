@@ -1,0 +1,8 @@
+Naslov: Završni bezbjednosni izvještaj za Projekat Aurora
+Tip: Bezbjednosni izvještaj
+Autor: Petar Janković
+Datum: 2026-04-22
+
+Sektor za informacionu bezbjednost završio je detaljnu provjeru kontrola pristupa i enkripcije za Projekat Aurora.
+Sve ranije uočene nepravilnosti su otklonjene u potpunosti.
+Zvanični status bezbjednosne revizije za Projekat Aurora je od danas: Odobreno.

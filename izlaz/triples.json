@@ -1,0 +1,606 @@
+{
+  "model": "qwen3.5:4b",
+  "generated_at": "2026-12-25",
+  "documents_count": 15,
+  "claims_count": 38,
+  "documents": [
+    {
+      "id": "01_odluka_uprave_pokretanje",
+      "filename": "01_odluka_uprave_pokretanje.txt",
+      "title": "Odluka uprave o pokretanju Projekta Aurora",
+      "doc_type": "Zvanična odluka uprave",
+      "author": "Upravni odbor",
+      "date": "2026-01-15",
+      "reliability": 0.95,
+      "body": "Upravni odbor zvanično odobrava pokretanje Projekta Aurora, koji obuhvata migraciju korporativnog ERP sistema na cloud infrastrukturu.\nUkupni odobreni budžet za Projekat Aurora iznosi 120000 EUR.\nKrajnji rok za završetak Projekta Aurora je 2026-06-30.\nZa voditelja Projekta Aurora imenovan je Marko Petrović, a kao cloud provajder izabran je AWS.",
+      "claims": [
+        {
+          "id": "01_odluka_uprave_pokretanje_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "120000 EUR",
+          "object_type": "Budget",
+          "quote": "Ukupni odobreni budžet za Projekat Aurora iznosi 120000 EUR.",
+          "confidence": 0.95,
+          "claim_date": "2026-01-15"
+        },
+        {
+          "id": "01_odluka_uprave_pokretanje_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-06-30",
+          "object_type": "Date",
+          "quote": "Krajnji rok za završetak Projekta Aurora je 2026-06-30.",
+          "confidence": 0.95,
+          "claim_date": "2026-01-15"
+        },
+        {
+          "id": "01_odluka_uprave_pokretanje_c3",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Za voditelja Projekta Aurora imenovan je Marko Petrović",
+          "confidence": 0.95,
+          "claim_date": "2026-01-15"
+        },
+        {
+          "id": "01_odluka_uprave_pokretanje_c4",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "AWS",
+          "object_type": "Vendor",
+          "quote": "kao cloud provajder izabran je AWS",
+          "confidence": 0.95,
+          "claim_date": "2026-01-15"
+        }
+      ]
+    },
+    {
+      "id": "02_zapisnik_kickoff",
+      "filename": "02_zapisnik_kickoff.txt",
+      "title": "Zapisnik sa uvodnog sastanka (Kick-off)",
+      "doc_type": "Zapisnik sa sastanka",
+      "author": "Jelena Nikolić",
+      "date": "2026-01-22",
+      "reliability": 0.75,
+      "body": "Na uvodnom sastanku za Projekat Aurora predstavljen je plan rada i podjela zaduženja.\nPotvrđeno je da Projekat Aurora vodi Marko Petrović i da je ciljni rok isporuke 2026-06-30.\nTrenutni projektni tim za Projekat Aurora broji 6 članova iz IT i poslovnog sektora.\nSljedeći statusni sastanak zakazan je za kraj februara.",
+      "claims": [
+        {
+          "id": "02_zapisnik_kickoff_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Potvrđeno je da Projekat Aurora vodi Marko Petrović",
+          "confidence": 0.95,
+          "claim_date": "2026-01-22"
+        },
+        {
+          "id": "02_zapisnik_kickoff_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-06-30",
+          "object_type": "Date",
+          "quote": "ciljni rok isporuke 2026-06-30",
+          "confidence": 0.95,
+          "claim_date": "2026-01-22"
+        },
+        {
+          "id": "02_zapisnik_kickoff_c3",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_TEAM_SIZE",
+          "object": "6 članova",
+          "object_type": "TeamSize",
+          "quote": "Trenutni projektni tim za Projekat Aurora broji 6 članova",
+          "confidence": 0.95,
+          "claim_date": "2026-01-22"
+        }
+      ]
+    },
+    {
+      "id": "03_mejl_it_sektor_cloud",
+      "filename": "03_mejl_it_sektor_cloud.txt",
+      "title": "Mejl IT sektora – izbor cloud platforme",
+      "doc_type": "Interni mejl",
+      "author": "Stefan Ilić",
+      "date": "2026-02-05",
+      "reliability": 0.6,
+      "body": "Zdravo svima, nakon internih testova u IT sektoru smatramo da je za Projekat Aurora tehnički bolje rješenje da koristi cloud provajdera Azure.\nNaš tim već ima iskustva sa Azure servisima pa bi migracija bila jednostavnija.\nJavite ako je potrebno da dopunimo tehničku dokumentaciju.",
+      "claims": [
+        {
+          "id": "03_mejl_it_sektor_cloud_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "Azure",
+          "object_type": "Vendor",
+          "quote": "za Projekat Aurora tehnički bolje rješenje da koristi cloud provajdera Azure",
+          "confidence": 0.95,
+          "claim_date": "2026-02-05"
+        }
+      ]
+    },
+    {
+      "id": "04_izvestaj_februar",
+      "filename": "04_izvestaj_februar.txt",
+      "title": "Mjesečni statusni izvještaj – februar 2026",
+      "doc_type": "Mjesečni izvještaj",
+      "author": "Marko Petrović",
+      "date": "2026-02-28",
+      "reliability": 0.85,
+      "body": "Projekat Aurora napreduje prema početnom planu za februar 2026. godine.\nPotvrđeni budžet za Projekat Aurora i dalje iznosi 120000 EUR, a planirani rok završetka je 2026-06-30.\nInfrastruktura za Projekat Aurora priprema se na platformi AWS.\nStatus bezbjednosne revizije za Projekat Aurora je trenutno: Na čekanju.",
+      "claims": [
+        {
+          "id": "04_izvestaj_februar_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "120000 EUR",
+          "object_type": "Budget",
+          "quote": "Potvrđeni budžet za Projekat Aurora i dalje iznosi 120000 EUR",
+          "confidence": 0.95,
+          "claim_date": "2026-02-28"
+        },
+        {
+          "id": "04_izvestaj_februar_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-06-30",
+          "object_type": "Date",
+          "quote": "planirani rok završetka je 2026-06-30",
+          "confidence": 0.95,
+          "claim_date": "2026-02-28"
+        },
+        {
+          "id": "04_izvestaj_februar_c3",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "AWS",
+          "object_type": "Vendor",
+          "quote": "Infrastruktura za Projekat Aurora priprema se na platformi AWS",
+          "confidence": 0.95,
+          "claim_date": "2026-02-28"
+        },
+        {
+          "id": "04_izvestaj_februar_c4",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_SECURITY_STATUS",
+          "object": "Na čekanju",
+          "object_type": "Status",
+          "quote": "Status bezbjednosne revizije za Projekat Aurora je trenutno: Na čekanju",
+          "confidence": 0.95,
+          "claim_date": "2026-02-28"
+        },
+        {
+          "id": "04_izvestaj_februar_c5",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Autor: Marko Petrović",
+          "confidence": 0.95,
+          "claim_date": "2026-02-28"
+        }
+      ]
+    },
+    {
+      "id": "05_chat_beleska_tim",
+      "filename": "05_chat_beleska_tim.txt",
+      "title": "Neformalna bilješka sa timskog chata",
+      "doc_type": "Neformalna bilješka",
+      "author": "Nikola Lazić",
+      "date": "2026-03-04",
+      "reliability": 0.45,
+      "body": "Po priči sa sastanka iza zatvorenih vrata, budžet za Projekat Aurora je navodno povećan na 150000 EUR.\nTakođe se pominje da je realan rok za završetak Projekta Aurora tek 2026-09-15 zbog kašnjenja u integracijama.\nOvo još nije zvanično potvrđeno dokumentom.",
+      "claims": [
+        {
+          "id": "05_chat_beleska_tim_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "150000 EUR",
+          "object_type": "Budget",
+          "quote": "budžet za Projekat Aurora je navodno povećan na 150000 EUR",
+          "confidence": 0.85,
+          "claim_date": "2026-03-04"
+        },
+        {
+          "id": "05_chat_beleska_tim_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-09-15",
+          "object_type": "Date",
+          "quote": "realan rok za završetak Projekta Aurora tek 2026-09-15",
+          "confidence": 0.85,
+          "claim_date": "2026-03-04"
+        }
+      ]
+    },
+    {
+      "id": "06_zapisnik_upravljanje_rizicima",
+      "filename": "06_zapisnik_upravljanje_rizicima.txt",
+      "title": "Zapisnik sa sastanka o upravljanju rizicima",
+      "doc_type": "Zapisnik sa sastanka",
+      "author": "Milica Stojanović",
+      "date": "2026-03-12",
+      "reliability": 0.75,
+      "body": "Sastanku je predsjedavao voditelj Projekta Aurora, Marko Petrović.\nZbog nedostatka dokumentacije o kontroli pristupa, status bezbjednosne revizije za Projekat Aurora ocijenjen je kao: Blokirano.\nTim mora hitno dostaviti tražene sigurnosne mjere kako bi se izbjeglo dalje odlaganje.",
+      "claims": [
+        {
+          "id": "06_zapisnik_upravljanje_rizicima_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Sastanku je predsjedavao voditelj Projekta Aurora, Marko Petrović.",
+          "confidence": 0.95,
+          "claim_date": "2026-03-12"
+        },
+        {
+          "id": "06_zapisnik_upravljanje_rizicima_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_SECURITY_STATUS",
+          "object": "Blokirano",
+          "object_type": "Status",
+          "quote": "status bezbjednosne revizije za Projekat Aurora ocijenjen je kao: Blokirano.",
+          "confidence": 0.95,
+          "claim_date": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "id": "07_mejl_finansije_budzet",
+      "filename": "07_mejl_finansije_budzet.txt",
+      "title": "Mejl sektora finansija o troškovima",
+      "doc_type": "Interni mejl",
+      "author": "Dragana Simić",
+      "date": "2026-03-20",
+      "reliability": 0.6,
+      "body": "Obavještavamo tim da je u finansijskim projekcijama za drugi kvartal budžet za Projekat Aurora ažuriran na 150000 EUR.\nDodatna sredstva su predviđena za licence i migraciju podataka na cloud platformu AWS.\nČekamo formalni aneks odluke uprave radi knjiženja.",
+      "claims": [
+        {
+          "id": "07_mejl_finansije_budzet_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "150000 EUR",
+          "object_type": "Budget",
+          "quote": "budžet za Projekat Aurora ažuriran na 150000 EUR",
+          "confidence": 0.95,
+          "claim_date": "2026-03-20"
+        },
+        {
+          "id": "07_mejl_finansije_budzet_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "AWS",
+          "object_type": "Vendor",
+          "quote": "migraciju podataka na cloud platformu AWS",
+          "confidence": 0.95,
+          "claim_date": "2026-03-20"
+        }
+      ]
+    },
+    {
+      "id": "08_odluka_uprave_aneks1",
+      "filename": "08_odluka_uprave_aneks1.txt",
+      "title": "Aneks 1 zvanične odluke uprave za Projekat Aurora",
+      "doc_type": "Zvanična odluka uprave",
+      "author": "Upravni odbor",
+      "date": "2026-03-28",
+      "reliability": 0.95,
+      "body": "Upravni odbor usvaja Aneks 1 za Projekat Aurora zbog proširenog obima migracije.\nNovi zvanični budžet za Projekat Aurora odobrava se u iznosu od 150000 EUR.\nNovi zvanični rok završetka Projekta Aurora pomjera se na 2026-07-31.",
+      "claims": [
+        {
+          "id": "08_odluka_uprave_aneks1_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "150000 EUR",
+          "object_type": "Budget",
+          "quote": "Novi zvanični budžet za Projekat Aurora odobrava se u iznosu od 150000 EUR.",
+          "confidence": 0.95,
+          "claim_date": "2026-03-28"
+        },
+        {
+          "id": "08_odluka_uprave_aneks1_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-07-31",
+          "object_type": "Date",
+          "quote": "Novi zvanični rok završetka Projekta Aurora pomjera se na 2026-07-31.",
+          "confidence": 0.95,
+          "claim_date": "2026-03-28"
+        }
+      ]
+    },
+    {
+      "id": "09_izvestaj_mart",
+      "filename": "09_izvestaj_mart.txt",
+      "title": "Mjesečni statusni izvještaj – mart 2026",
+      "doc_type": "Mjesečni izvještaj",
+      "author": "Marko Petrović",
+      "date": "2026-03-31",
+      "reliability": 0.85,
+      "body": "Nakon usvajanja Aneksa 1, Projekat Aurora raspolaže budžetom od 150000 EUR, a rok završetka je 2026-07-31.\nTehnička infrastruktura za Projekat Aurora ostaje na cloud provajderu AWS.\nStatus bezbjednosne revizije za Projekat Aurora je i dalje: Na čekanju, jer čekamo završni pregled sigurnosnog tima.",
+      "claims": [
+        {
+          "id": "09_izvestaj_mart_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "150000 EUR",
+          "object_type": "Budget",
+          "quote": "raspolaze budžetom od 150000 EUR",
+          "confidence": 0.95,
+          "claim_date": "2026-03-31"
+        },
+        {
+          "id": "09_izvestaj_mart_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-07-31",
+          "object_type": "Date",
+          "quote": "rok završetka je 2026-07-31",
+          "confidence": 0.95,
+          "claim_date": "2026-03-31"
+        },
+        {
+          "id": "09_izvestaj_mart_c3",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "AWS",
+          "object_type": "Vendor",
+          "quote": "ostaje na cloud provajderu AWS",
+          "confidence": 0.95,
+          "claim_date": "2026-03-31"
+        },
+        {
+          "id": "09_izvestaj_mart_c4",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_SECURITY_STATUS",
+          "object": "Na čekanju",
+          "object_type": "Status",
+          "quote": "Status bezbjednosne revizije za Projekat Aurora je i dalje: Na čekanju",
+          "confidence": 0.95,
+          "claim_date": "2026-03-31"
+        },
+        {
+          "id": "09_izvestaj_mart_c5",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Autor: Marko Petrović",
+          "confidence": 0.95,
+          "claim_date": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "id": "10_mejl_hr_voditelj",
+      "filename": "10_mejl_hr_voditelj.txt",
+      "title": "Mejl HR sektora – promjena voditelja projekta",
+      "doc_type": "Interni mejl",
+      "author": "Ivana Đorđević",
+      "date": "2026-04-06",
+      "reliability": 0.6,
+      "body": "Poštovani, obavještavamo sve uključene timove da od ponedjeljka Projekat Aurora preuzima i vodi Ana Kovačević.\nPrethodni voditelj prelazi na drugu stratešku inicijativu u kompaniji.\nMolimo da svu dalju komunikaciju za Projekat Aurora usmjerite na Anu.",
+      "claims": [
+        {
+          "id": "10_mejl_hr_voditelj_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Ana Kovačević",
+          "object_type": "Person",
+          "quote": "od ponedjeljka Projekat Aurora preuzima i vodi Ana Kovačević",
+          "confidence": 0.95,
+          "claim_date": "2026-04-06"
+        }
+      ]
+    },
+    {
+      "id": "11_zapisnik_status_april",
+      "filename": "11_zapisnik_status_april.txt",
+      "title": "Zapisnik sa statusnog sastanka – april 2026",
+      "doc_type": "Zapisnik sa sastanka",
+      "author": "Jelena Nikolić",
+      "date": "2026-04-14",
+      "reliability": 0.75,
+      "body": "Sastanak za Projekat Aurora vodila je nova voditeljka projekta Ana Kovačević.\nZbog proširenja obima posla, projektni tim za Projekat Aurora sada broji 8 članova.\nDogovoreno je da se fokus prebaci na završno testiranje migracije ERP modula.",
+      "claims": [
+        {
+          "id": "11_zapisnik_status_april_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Ana Kovačević",
+          "object_type": "Person",
+          "quote": "Sastanak za Projekat Aurora vodila je nova voditeljka projekta Ana Kovačević.",
+          "confidence": 0.95,
+          "claim_date": "2026-04-14"
+        },
+        {
+          "id": "11_zapisnik_status_april_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_TEAM_SIZE",
+          "object": "8 članova",
+          "object_type": "TeamSize",
+          "quote": "projektni tim za Projekat Aurora sada broji 8 članova.",
+          "confidence": 0.95,
+          "claim_date": "2026-04-14"
+        }
+      ]
+    },
+    {
+      "id": "12_mejl_dobavljac_azure",
+      "filename": "12_mejl_dobavljac_azure.txt",
+      "title": "Mejl IT sektora – dogovor sa dobavljačem",
+      "doc_type": "Interni mejl",
+      "author": "Stefan Ilić",
+      "date": "2026-04-18",
+      "reliability": 0.6,
+      "body": "Kratak podsjetnik iz IT sektora: dobavljač je poslao ažuriranu ponudu za okruženje na platformi Azure za Projekat Aurora.\nPo našem mišljenju Projekat Aurora treba da koristi cloud provajdera Azure radi bolje integracije sa aktivnim direktorijumom.\nOčekujemo potvrdu menadžmenta do kraja sedmice.",
+      "claims": [
+        {
+          "id": "12_mejl_dobavljac_azure_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "Azure",
+          "object_type": "Vendor",
+          "quote": "dobavljač je poslao ažuriranu ponudu za okruženje na platformi Azure za Projekat Aurora",
+          "confidence": 0.95,
+          "claim_date": "2026-04-18"
+        }
+      ]
+    },
+    {
+      "id": "13_izvestaj_bezbednost",
+      "filename": "13_izvestaj_bezbednost.txt",
+      "title": "Završni bezbjednosni izvještaj za Projekat Aurora",
+      "doc_type": "Bezbjednosni izvještaj",
+      "author": "Petar Janković",
+      "date": "2026-04-22",
+      "reliability": 0.9,
+      "body": "Sektor za informacionu bezbjednost završio je detaljnu provjeru kontrola pristupa i enkripcije za Projekat Aurora.\nSve ranije uočene nepravilnosti su otklonjene u potpunosti.\nZvanični status bezbjednosne revizije za Projekat Aurora je od danas: Odobreno.",
+      "claims": [
+        {
+          "id": "13_izvestaj_bezbednost_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_SECURITY_STATUS",
+          "object": "Odobreno",
+          "object_type": "Status",
+          "quote": "Zvanični status bezbjednosne revizije za Projekat Aurora je od danas: Odobreno.",
+          "confidence": 0.95,
+          "claim_date": "2026-04-22"
+        }
+      ]
+    },
+    {
+      "id": "14_chat_beleska_rok",
+      "filename": "14_chat_beleska_rok.txt",
+      "title": "Neformalna bilješka sa chata – rokovi i vođstvo",
+      "doc_type": "Neformalna bilješka",
+      "author": "Nikola Lazić",
+      "date": "2026-04-25",
+      "reliability": 0.45,
+      "body": "Čuo sam u prolazu da će se rok za Projekat Aurora svakako produžiti do 2026-09-15.\nNisam siguran ko je zvanično nadležan, u staroj tabeli i dalje piše da Projekat Aurora vodi Marko Petrović.\nProvjerite ovo prije sljedeće prezentacije za upravu.",
+      "claims": [
+        {
+          "id": "14_chat_beleska_rok_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-09-15",
+          "object_type": "Date",
+          "quote": "rok za Projekat Aurora svakako produžiti do 2026-09-15",
+          "confidence": 0.85,
+          "claim_date": "2026-04-25"
+        },
+        {
+          "id": "14_chat_beleska_rok_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Marko Petrović",
+          "object_type": "Person",
+          "quote": "Projekat Aurora vodi Marko Petrović",
+          "confidence": 0.75,
+          "claim_date": "2026-04-25"
+        }
+      ]
+    },
+    {
+      "id": "15_izvestaj_april_final",
+      "filename": "15_izvestaj_april_final.txt",
+      "title": "Završni mjesečni izvještaj – april 2026",
+      "doc_type": "Mjesečni izvještaj",
+      "author": "Ana Kovačević",
+      "date": "2026-04-30",
+      "reliability": 0.85,
+      "body": "Kao voditelj Projekta Aurora, potvrđujem da projekat ulazi u završnu fazu testiranja.\nVažeći budžet za Projekat Aurora je 150000 EUR, a ciljni rok isporuke ostaje 2026-07-31.\nProdukciona okolina za Projekat Aurora postavljena je kod cloud provajdera AWS.\nStatus bezbjednosne revizije za Projekat Aurora je: Odobreno.",
+      "claims": [
+        {
+          "id": "15_izvestaj_april_final_c1",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_BUDGET",
+          "object": "150000 EUR",
+          "object_type": "Budget",
+          "quote": "Važeći budžet za Projekat Aurora je 150000 EUR",
+          "confidence": 0.95,
+          "claim_date": "2026-04-30"
+        },
+        {
+          "id": "15_izvestaj_april_final_c2",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_DEADLINE",
+          "object": "2026-07-31",
+          "object_type": "Date",
+          "quote": "ciljni rok isporuke ostaje 2026-07-31",
+          "confidence": 0.95,
+          "claim_date": "2026-04-30"
+        },
+        {
+          "id": "15_izvestaj_april_final_c3",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "USES_VENDOR",
+          "object": "AWS",
+          "object_type": "Vendor",
+          "quote": "Produkciona okolina za Projekat Aurora postavljena je kod cloud provajdera AWS",
+          "confidence": 0.95,
+          "claim_date": "2026-04-30"
+        },
+        {
+          "id": "15_izvestaj_april_final_c4",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "HAS_SECURITY_STATUS",
+          "object": "Odobreno",
+          "object_type": "Status",
+          "quote": "Status bezbjednosne revizije za Projekat Aurora je: Odobreno",
+          "confidence": 0.95,
+          "claim_date": "2026-04-30"
+        },
+        {
+          "id": "15_izvestaj_april_final_c5",
+          "subject": "Projekat Aurora",
+          "subject_type": "Project",
+          "predicate": "LED_BY",
+          "object": "Ana Kovačević",
+          "object_type": "Person",
+          "quote": "Kao voditelj Projekta Aurora, potvrđujem...",
+          "confidence": 0.95,
+          "claim_date": "2026-04-30"
+        }
+      ]
+    }
+  ]
+}

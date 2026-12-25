@@ -1,0 +1,9 @@
+Naslov: Odluka uprave o pokretanju Projekta Aurora
+Tip: Zvanična odluka uprave
+Autor: Upravni odbor
+Datum: 2026-01-15
+
+Upravni odbor zvanično odobrava pokretanje Projekta Aurora, koji obuhvata migraciju korporativnog ERP sistema na cloud infrastrukturu.
+Ukupni odobreni budžet za Projekat Aurora iznosi 120000 EUR.
+Krajnji rok za završetak Projekta Aurora je 2026-06-30.
+Za voditelja Projekta Aurora imenovan je Marko Petrović, a kao cloud provajder izabran je AWS.

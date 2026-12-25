@@ -1,0 +1,65 @@
+========================================================================
+IZVJEŠTAJ DETEKCIJE KONTRADIKCIJA — PROJEKAT AURORA
+Baza: projekataurora | Dokumenti: 15 | Tvrdnje: 38 | Entiteti: 15
+========================================================================
+
+Pronađeno konfliktnih relacija: 6
+
+1. [HAS_BUDGET] Budžet (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  150000 EUR         | skor: 0.92 | izvora: 5 | max_rel: 0.95 | svjez_aut: 0.85 | zadnji: 2026-04-30 << NAJPOUZDANIJA
+       Izvori: 05_chat_beleska_tim (2026-03-04), 07_mejl_finansije_budzet (2026-03-20), 08_odluka_uprave_aneks1 (2026-03-28), 09_izvestaj_mart (2026-03-31), 15_izvestaj_april_final (2026-04-30)
+   #2  120000 EUR         | skor: 0.70 | izvora: 2 | max_rel: 0.95 | svjez_aut: 0.36 | zadnji: 2026-02-28
+       Izvori: 01_odluka_uprave_pokretanje (2026-01-15), 04_izvestaj_februar (2026-02-28)
+
+2. [HAS_DEADLINE] Rok završetka (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  2026-07-31         | skor: 0.92 | izvora: 3 | max_rel: 0.95 | svjez_aut: 0.85 | zadnji: 2026-04-30 << NAJPOUZDANIJA
+       Izvori: 08_odluka_uprave_aneks1 (2026-03-28), 09_izvestaj_mart (2026-03-31), 15_izvestaj_april_final (2026-04-30)
+   #2  2026-06-30         | skor: 0.75 | izvora: 3 | max_rel: 0.95 | svjez_aut: 0.36 | zadnji: 2026-02-28
+       Izvori: 01_odluka_uprave_pokretanje (2026-01-15), 02_zapisnik_kickoff (2026-01-22), 04_izvestaj_februar (2026-02-28)
+   #3  2026-09-15         | skor: 0.52 | izvora: 2 | max_rel: 0.45 | svjez_aut: 0.43 | zadnji: 2026-04-25
+       Izvori: 05_chat_beleska_tim (2026-03-04), 14_chat_beleska_rok (2026-04-25)
+
+3. [HAS_SECURITY_STATUS] Status bezbjednosne revizije (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  Odobreno           | skor: 0.85 | izvora: 2 | max_rel: 0.90 | svjez_aut: 0.85 | zadnji: 2026-04-30 << NAJPOUZDANIJA
+       Izvori: 13_izvestaj_bezbednost (2026-04-22), 15_izvestaj_april_final (2026-04-30)
+   #2  Na čekanju         | skor: 0.75 | izvora: 2 | max_rel: 0.85 | svjez_aut: 0.61 | zadnji: 2026-03-31
+       Izvori: 04_izvestaj_februar (2026-02-28), 09_izvestaj_mart (2026-03-31)
+   #3  Blokirano          | skor: 0.59 | izvora: 1 | max_rel: 0.75 | svjez_aut: 0.40 | zadnji: 2026-03-12
+       Izvori: 06_zapisnik_upravljanje_rizicima (2026-03-12)
+
+4. [HAS_TEAM_SIZE] Veličina tima (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  8 članova          | skor: 0.67 | izvora: 1 | max_rel: 0.75 | svjez_aut: 0.64 | zadnji: 2026-04-14 << NAJPOUZDANIJA
+       Izvori: 11_zapisnik_status_april (2026-04-14)
+   #2  6 članova          | skor: 0.46 | izvora: 1 | max_rel: 0.75 | svjez_aut: 0.05 | zadnji: 2026-01-22
+       Izvori: 02_zapisnik_kickoff (2026-01-22)
+
+5. [LED_BY] Voditelj projekta (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  Ana Kovačević      | skor: 0.88 | izvora: 3 | max_rel: 0.85 | svjez_aut: 0.85 | zadnji: 2026-04-30 << NAJPOUZDANIJA
+       Izvori: 10_mejl_hr_voditelj (2026-04-06), 11_zapisnik_status_april (2026-04-14), 15_izvestaj_april_final (2026-04-30)
+   #2  Marko Petrović     | skor: 0.83 | izvora: 6 | max_rel: 0.95 | svjez_aut: 0.61 | zadnji: 2026-04-25
+       Izvori: 01_odluka_uprave_pokretanje (2026-01-15), 02_zapisnik_kickoff (2026-01-22), 04_izvestaj_februar (2026-02-28), 06_zapisnik_upravljanje_rizicima (2026-03-12), 09_izvestaj_mart (2026-03-31), 14_chat_beleska_rok (2026-04-25)
+
+6. [USES_VENDOR] Cloud provajder (Projekat Aurora)
+------------------------------------------------------------------------
+   #1  AWS                | skor: 0.92 | izvora: 5 | max_rel: 0.95 | svjez_aut: 0.85 | zadnji: 2026-04-30 << NAJPOUZDANIJA
+       Izvori: 01_odluka_uprave_pokretanje (2026-01-15), 04_izvestaj_februar (2026-02-28), 07_mejl_finansije_budzet (2026-03-20), 09_izvestaj_mart (2026-03-31), 15_izvestaj_april_final (2026-04-30)
+   #2  Azure              | skor: 0.62 | izvora: 2 | max_rel: 0.60 | svjez_aut: 0.53 | zadnji: 2026-04-18
+       Izvori: 03_mejl_it_sektor_cloud (2026-02-05), 12_mejl_dobavljac_azure (2026-04-18)
+
+========================================================================
+REVIZIJA IZVORA (SPORNA VS ZASTARJELA ODSTUPANJA)
+========================================================================
+ - 14_chat_beleska_rok              | sporno: 2 | zastarjelo: 0 | pouzdanost: 0.45 | 2026-04-25 | Nikola Lazić
+ - 05_chat_beleska_tim              | sporno: 1 | zastarjelo: 0 | pouzdanost: 0.45 | 2026-03-04 | Nikola Lazić
+ - 03_mejl_it_sektor_cloud          | sporno: 1 | zastarjelo: 0 | pouzdanost: 0.60 | 2026-02-05 | Stefan Ilić
+ - 12_mejl_dobavljac_azure          | sporno: 1 | zastarjelo: 0 | pouzdanost: 0.60 | 2026-04-18 | Stefan Ilić
+ - 04_izvestaj_februar              | sporno: 0 | zastarjelo: 4 | pouzdanost: 0.85 | 2026-02-28 | Marko Petrović
+ - 02_zapisnik_kickoff              | sporno: 0 | zastarjelo: 3 | pouzdanost: 0.75 | 2026-01-22 | Jelena Nikolić
+ - 01_odluka_uprave_pokretanje      | sporno: 0 | zastarjelo: 3 | pouzdanost: 0.95 | 2026-01-15 | Upravni odbor
+ - 06_zapisnik_upravljanje_rizicima | sporno: 0 | zastarjelo: 2 | pouzdanost: 0.75 | 2026-03-12 | Milica Stojanović
+ - 09_izvestaj_mart                 | sporno: 0 | zastarjelo: 2 | pouzdanost: 0.85 | 2026-03-31 | Marko Petrović

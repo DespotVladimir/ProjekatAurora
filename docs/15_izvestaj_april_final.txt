@@ -1,0 +1,9 @@
+Naslov: Završni mjesečni izvještaj – april 2026
+Tip: Mjesečni izvještaj
+Autor: Ana Kovačević
+Datum: 2026-04-30
+
+Kao voditelj Projekta Aurora, potvrđujem da projekat ulazi u završnu fazu testiranja.
+Važeći budžet za Projekat Aurora je 150000 EUR, a ciljni rok isporuke ostaje 2026-07-31.
+Produkciona okolina za Projekat Aurora postavljena je kod cloud provajdera AWS.
+Status bezbjednosne revizije za Projekat Aurora je: Odobreno.

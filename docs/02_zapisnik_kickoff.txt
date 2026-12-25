@@ -1,0 +1,9 @@
+Naslov: Zapisnik sa uvodnog sastanka (Kick-off)
+Tip: Zapisnik sa sastanka
+Autor: Jelena Nikolić
+Datum: 2026-01-22
+
+Na uvodnom sastanku za Projekat Aurora predstavljen je plan rada i podjela zaduženja.
+Potvrđeno je da Projekat Aurora vodi Marko Petrović i da je ciljni rok isporuke 2026-06-30.
+Trenutni projektni tim za Projekat Aurora broji 6 članova iz IT i poslovnog sektora.
+Sljedeći statusni sastanak zakazan je za kraj februara.

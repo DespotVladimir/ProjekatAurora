@@ -1,0 +1,8 @@
+Naslov: Mejl IT sektora – izbor cloud platforme
+Tip: Interni mejl
+Autor: Stefan Ilić
+Datum: 2026-02-05
+
+Zdravo svima, nakon internih testova u IT sektoru smatramo da je za Projekat Aurora tehnički bolje rješenje da koristi cloud provajdera Azure.
+Naš tim već ima iskustva sa Azure servisima pa bi migracija bila jednostavnija.
+Javite ako je potrebno da dopunimo tehničku dokumentaciju.

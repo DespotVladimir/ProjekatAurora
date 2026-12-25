@@ -1,0 +1,8 @@
+Naslov: Zapisnik sa statusnog sastanka – april 2026
+Tip: Zapisnik sa sastanka
+Autor: Jelena Nikolić
+Datum: 2026-04-14
+
+Sastanak za Projekat Aurora vodila je nova voditeljka projekta Ana Kovačević.
+Zbog proširenja obima posla, projektni tim za Projekat Aurora sada broji 8 članova.
+Dogovoreno je da se fokus prebaci na završno testiranje migracije ERP modula.

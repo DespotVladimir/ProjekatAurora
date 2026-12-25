@@ -1,0 +1,8 @@
+Naslov: Mejl IT sektora – dogovor sa dobavljačem
+Tip: Interni mejl
+Autor: Stefan Ilić
+Datum: 2026-04-18
+
+Kratak podsjetnik iz IT sektora: dobavljač je poslao ažuriranu ponudu za okruženje na platformi Azure za Projekat Aurora.
+Po našem mišljenju Projekat Aurora treba da koristi cloud provajdera Azure radi bolje integracije sa aktivnim direktorijumom.
+Očekujemo potvrdu menadžmenta do kraja sedmice.

@@ -1,0 +1,8 @@
+Naslov: Mejl sektora finansija o troškovima
+Tip: Interni mejl
+Autor: Dragana Simić
+Datum: 2026-03-20
+
+Obavještavamo tim da je u finansijskim projekcijama za drugi kvartal budžet za Projekat Aurora ažuriran na 150000 EUR.
+Dodatna sredstva su predviđena za licence i migraciju podataka na cloud platformu AWS.
+Čekamo formalni aneks odluke uprave radi knjiženja.
